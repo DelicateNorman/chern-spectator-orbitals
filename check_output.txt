@@ -1,0 +1,54 @@
+python3 -B submission/active.py
+rank 15 nullity 12 positive 7 orbit 5
+det(t I + R) coefficients [1, 72240, 1888560000, 21491910144000, 103758221376000000, 220781271905280000000, 177208714690560000000000, 13747940927078400000000000, 0, 0, 0, 0, 0]
+exit 0
+
+python3 -B submission/column.py
+leakage margin above 1/57 confirmed
+clear denominator 6000
+1 3161.825543188996
+2 2176379.4049492525
+3 5073695627.559566
+4 3440467140914.279
+5 6131299169482.583
+6 3992469990125538.0
+7 9.307456733142843e+18
+8 6.060663371137522e+21
+9 9.415085253596961e+24
+10 2.976420470147943e+29
+11 5.340602426235689e+33
+12 3.848847152153472e+37
+13 5.6090030317204514e+41
+14 2.0542884060385277e+43
+15 1.0650419021520298e+46
+16 1.806677662791778e+49
+17 5.1937067543209196e+48
+18 3.437495307839342e+51
+18 positive minors; weight signs and both annihilators verified
+exit 0
+
+python3 -B submission/interval.py
+160 positive pivots 18 min [0.2874727939 +/- 1.81e-11] wrong 11 and missing gauge rejected
+256 positive pivots 18 min [0.2874727939 +/- 1.81e-11] wrong 11 and missing gauge rejected
+determinant [3.43749530783934196e+51 +/- 4.72e+33]
+exit 0
+
+python3 -B submission/controls.py
+rejected must improve benchmark
+relaxed example passed
+rejected Chern +1 not certified
+rejected rank not certified
+rejected entry
+rejected entry
+rejected parameters
+rejected format
+rejected tolerance
+rejected spectral corner
+rejected Chern +1 not certified
+rejected Chern +1 not certified
+rejected unresolved
+rejected spectral corner
+35/10000 amplitude certified after splitting, 40/10000 overshoot detected
+independent quadrature 28 1.0000000000362221 0.9999999845332533
+independent quadrature 43 1.00000000003622 0.9999999845332542
+exit 0
